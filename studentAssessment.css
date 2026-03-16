@@ -1,0 +1,49 @@
+table,
+th,
+td {
+  border: 1px solid rgb(206, 189, 189);
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.vertical {
+  writing-mode: vertical-rl;
+  text-align: center;
+  font-weight: bold;
+  transform: rotate(180deg);
+}
+
+#container {
+  margin: 25px;
+  display: inline-block;
+}
+
+#header {
+  margin-left: 10%;
+}
+
+th {
+  background-color: black;
+  padding: 10px;
+  color: white;
+}
+
+.red {
+  background-color: rgb(186, 87, 41);
+}
+
+.blue {
+  background-color: rgb(28, 118, 153);
+}
+
+.green {
+  background-color: rgb(37, 101, 37);
+}
+
+.bluish-black {
+  background-color: rgb(28, 30, 52);
+}
+
+#last-text {
+  float: right;
+}
